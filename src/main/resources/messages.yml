@@ -1,0 +1,43 @@
+command:
+  no-permission:
+    - "[message] &#FB8808▶ &fНедостаточно &#FB8808прав &fдля использования этой команды!"
+    - "[sound] BLOCK_ANVIL_LAND"
+  player-only:
+    - "[message] &#FB8808▶ &fЭта команда доступна только &#FB8808игрокам&f!"
+  usage:
+    - "[message] &#FB8808▶ &fИспользование: &#FFFF00/icertp reload"
+  reloaded:
+    - "[message] &#FFFF00◆ &fКонфигурация успешно &#FFFF00перезагружена&f!"
+    - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+
+rtp:
+  searching:
+    - "[message] &#FFFF00▶ &fПоиск безопасного места для &#FFFF00телепортации&f..."
+    - "[sound] UI_BUTTON_CLICK"
+  teleported:
+    - "[message] &#FFFF00◆ &fВы телепортированы на координаты &#FFFF00{x}&f, &#FFFF00{y}&f, &#FFFF00{z}&f!"
+    - "[actionbar] &#FFFF00◆ &fКоординаты: &#FFFF00{x} {y} {z}"
+    - "[sound] ENTITY_ENDERMAN_TELEPORT"
+  cooldown:
+    - "[message] &#FB8808▶ &fПодождите ещё &#FB8808{time} &fперед повторной телепортацией!"
+    - "[sound] BLOCK_ANVIL_LAND"
+  already-searching:
+    - "[message] &#FB8808▶ &fПоиск безопасного места уже &#FB8808выполняется&f!"
+    - "[sound] BLOCK_ANVIL_LAND"
+  no-mode-permission:
+    - "[message] &#FB8808▶ &fУ вас нет &#FB8808прав &fна этот тип телепортации!"
+    - "[sound] BLOCK_ANVIL_LAND"
+  world-not-found:
+    - "[message] &#FB8808▶ &fЦелевой мир &#FB8808{world} &fне найден!"
+    - "[sound] BLOCK_ANVIL_LAND"
+  no-players-nearby:
+    - "[message] &#FB8808▶ &fВ мире сейчас нет других &#FB8808подходящих игроков&f!"
+    - "[sound] BLOCK_ANVIL_LAND"
+  failed:
+    - "[message] &#FB8808▶ &fНе удалось найти &#FB8808безопасное место&f, попробуйте ещё раз!"
+    - "[sound] BLOCK_ANVIL_LAND"
+
+status:
+  ready: "&#FFFF00Доступно"
+  cooldown: "&#FB8808Осталось {time}"
+  no-permission: "&#FB8808Нет прав"

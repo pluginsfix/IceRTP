@@ -1,0 +1,89 @@
+config-version: 1
+
+target-world: world
+max-attempts: 15
+border-margin: 32
+resistance-seconds: 3
+
+menu:
+  title: "&#FFFF00▶ &fСлучайная телепортация"
+  size: 27
+  filler:
+    material: LIGHT_BLUE_STAINED_GLASS_PANE
+    name: " "
+    slots:
+      - 0
+      - 1
+      - 7
+      - 8
+      - 9
+      - 17
+      - 18
+      - 19
+      - 25
+      - 26
+  dark-filler:
+    material: BLACK_STAINED_GLASS_PANE
+    name: " "
+    slots:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 10
+      - 12
+      - 14
+      - 16
+      - 20
+      - 21
+      - 22
+      - 23
+      - 24
+
+modes:
+  normal:
+    slot: 11
+    material: COMPASS
+    name: "&#FFFF00◆ &fОбычный РТП"
+    min-radius: 500
+    max-radius: 3000
+    cooldown-seconds: 30
+    permission: icertp.type.normal
+    lore:
+      - ""
+      - "&f  &#FFFF00◆ &fРадиус: &#FFFF00500 &f- &#FFFF003 000 &fблоков"
+      - "&f  &#FFFF00◆ &fЗадержка: &#FFFF0030 сек."
+      - "&f  &#FFFF00◆ &fСтатус: {status}"
+      - ""
+      - "&#FFFF00▶ &fНажмите, чтобы телепортироваться"
+  far:
+    slot: 13
+    material: ENDER_EYE
+    name: "&#FFFF00◆ &fДальний РТП"
+    min-radius: 3000
+    max-radius: 10000
+    cooldown-seconds: 120
+    permission: icertp.type.far
+    lore:
+      - ""
+      - "&f  &#FFFF00◆ &fРадиус: &#FFFF003 000 &f- &#FFFF0010 000 &fблоков"
+      - "&f  &#FFFF00◆ &fЗадержка: &#FFFF002 мин."
+      - "&f  &#FFFF00◆ &fСтатус: {status}"
+      - ""
+      - "&#FFFF00▶ &fНажмите, чтобы телепортироваться"
+  near:
+    slot: 15
+    material: PLAYER_HEAD
+    name: "&#FB8808◆ &fРядом с игроками"
+    min-distance: 150
+    max-distance: 500
+    cooldown-seconds: 180
+    permission: icertp.type.near
+    lore:
+      - ""
+      - "&f  &#FB8808◆ &fДистанция: &#FB8808150 &f- &#FB8808500 &fблоков"
+      - "&f  &#FB8808◆ &fЗадержка: &#FB88083 мин."
+      - "&f  &#FB8808◆ &fСтатус: {status}"
+      - ""
+      - "&#FB8808▶ &fНажмите, чтобы найти игрока"

@@ -1,0 +1,37 @@
+name: IceRTP
+version: 1.0.0
+main: pluginsfix.icertp.IceRTP
+api-version: '1.21'
+folia-supported: true
+author: pluginsfix
+description: Menu-driven random teleportation plugin with normal, far and near-player modes
+
+commands:
+  rtp:
+    description: Open random teleportation menu
+    usage: /rtp
+    permission: icertp.use
+  icertp:
+    description: Admin commands for IceRTP
+    usage: /icertp reload
+    permission: icertp.admin
+
+permissions:
+  icertp.use:
+    description: Allows opening the /rtp menu
+    default: true
+  icertp.type.normal:
+    description: Allows using normal random teleport
+    default: true
+  icertp.type.far:
+    description: Allows using far random teleport
+    default: true
+  icertp.type.near:
+    description: Allows using near-player random teleport
+    default: true
+  icertp.bypass.cooldown:
+    description: Bypasses teleportation cooldown
+    default: op
+  icertp.admin:
+    description: Allows reloading IceRTP configuration
+    default: op
